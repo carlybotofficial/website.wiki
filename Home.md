@@ -1,0 +1,1 @@
+Carly is a fun, fully customizeable discord bot. It has many commands and features ranging from moderation commands to fun commands! 
